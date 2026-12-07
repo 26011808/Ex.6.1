@@ -75,7 +75,9 @@ PROCEDURE:
 
 
 OUTPUT:
+
 <img width="780" height="467" alt="Screenshot 2026-12-07 184445" src="https://github.com/user-attachments/assets/82b388b7-f131-4aab-83b8-8380d1c42b6d" />
+
 <img width="812" height="585" alt="Screenshot 2026-12-07 184320" src="https://github.com/user-attachments/assets/ca7506b1-15e3-4dd1-b1a5-ad00d1249c6e" />
 
 
